@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — ROCK6 Global R&D Group</title>
+  <meta name="description" content="Submit your startup proposal to ROCK6 Global. We review every submission with care."/>
+  <meta name="keywords" content="ROCK6 Global, submit proposal, startup funding, R&D investment, venture capital, research group"/>
+  <link rel="canonical" href="https://rock6global.com/contact.html" />
+  <link rel="stylesheet" href="style.css"/>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"ROCK6 Global R&D Group","url":"https://rock6global.com","logo":"https://rock6global.com/logo.png","sameAs":["https://www.linkedin.com/company/rock6global","https://twitter.com/rock6global","https://www.facebook.com/rock6global","https://www.instagram.com/rock6global","https://www.youtube.com/@rock6global"],"contactPoint":[{"@type":"ContactPoint","email":"proposals@rock6global.com","telephone":"+1-800-800-65272","contactType":"customer service"}]}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">R6</span>
+      <span class="logo-text">ROCK6 <em>Global</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="industries.html">Industries</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero page-hero-sm">
+  <div class="page-hero-bg">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+  </div>
+  <div class="container">
+    <span class="section-label">Get In Touch</span>
+    <h1 class="page-title">Submit Your Proposal</h1>
+    <p class="page-sub">Tell us about your vision. We review every submission personally.</p>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section contact-section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- SIDEBAR -->
+      <div class="contact-sidebar">
+        <h3>What to Expect</h3>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="ps-num">01</div>
+            <div>
+              <h4>Submit Your Proposal</h4>
+              <p>Fill out the form with details about your company and investment needs.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="ps-num">02</div>
+            <div>
+              <h4>Initial Review</h4>
+              <p>Our team reviews your submission within 5–7 business days.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="ps-num">03</div>
+            <div>
+              <h4>Introductory Call</h4>
+              <p>Shortlisted proposals receive an invitation for a discovery call.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="ps-num">04</div>
+            <div>
+              <h4>Due Diligence</h4>
+              <p>We conduct thorough analysis and engage our R&D team.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="ps-num">05</div>
+            <div>
+              <h4>Investment Decision</h4>
+              <p>A final decision is communicated with full transparency.</p>
+            </div>
+          </div>
+        </div>
+        <div class="sidebar-contact-info">
+          <h4>Direct Contact</h4>
+          <p><span class="mono">Email</span> <a href="mailto:proposals@rock6global.com">proposals@rock6global.com</a></p>
+          <p><span class="mono">Phone</span> <a href="tel:+18008006572">+1 (800) ROCK6-GRP</a></p>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="contact-form-wrap">
+        <form class="proposal-form" id="proposalForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name <span class="req">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Jane Smith" required autocomplete="name"/>
+              <span class="form-error" id="fullNameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="companyName">Company Name <span class="req">*</span></label>
+              <input type="text" id="companyName" name="companyName" placeholder="Acme Corp" required autocomplete="organization"/>
+              <span class="form-error" id="companyNameError"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="jane@acmecorp.com" required autocomplete="email"/>
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 555 000 0000" autocomplete="tel"/>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="industry">Industry <span class="req">*</span></label>
+              <select id="industry" name="industry" required>
+                <option value="" disabled selected>Select an industry</option>
+                <option value="energy">Energy &amp; CleanTech</option>
+                <option value="health">HealthTech &amp; BioScience</option>
+                <option value="ai">AI &amp; Deep Tech</option>
+                <option value="infrastructure">Infrastructure &amp; Real Estate</option>
+                <option value="fintech">Fintech &amp; Finance</option>
+                <option value="edtech">EdTech &amp; Human Capital</option>
+                <option value="logistics">Logistics &amp; Supply Chain</option>
+                <option value="cyber">Cybersecurity &amp; Defense Tech</option>
+                <option value="other">Other / Emerging Sector</option>
+              </select>
+              <span class="form-error" id="industryError"></span>
+            </div>
+            <div class="form-group">
+              <label for="investment">Investment Required <span class="req">*</span></label>
+              <select id="investment" name="investment" required>
+                <option value="" disabled selected>Select range</option>
+                <option value="under-100k">Under $100K</option>
+                <option value="100k-500k">$100K – $500K</option>
+                <option value="500k-1m">$500K – $1M</option>
+                <option value="1m-5m">$1M – $5M</option>
+                <option value="5m-20m">$5M – $20M</option>
+                <option value="over-20m">$20M+</option>
+              </select>
+              <span class="form-error" id="investmentError"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="businessDescription">Business Description <span class="req">*</span></label>
+            <textarea id="businessDescription" name="businessDescription" rows="5" placeholder="Describe your company, the problem you're solving, your solution, traction, and team..." required></textarea>
+            <span class="form-error" id="businessDescriptionError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Message</label>
+            <textarea id="message" name="message" rows="3" placeholder="Anything else you'd like us to know?"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="pitchDeck">Pitch Deck (PDF, PPTX — max 20MB)</label>
+            <div class="file-upload-wrap" id="fileUploadWrap">
+              <input type="file" id="pitchDeck" name="pitchDeck" accept=".pdf,.pptx,.ppt" class="file-input"/>
+              <div class="file-upload-ui">
+                <span class="file-icon">📎</span>
+                <span class="file-label" id="fileLabel">Click to upload or drag &amp; drop</span>
+                <span class="file-hint">PDF or PPTX, max 20MB</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Honeypot spam protection -->
+          <div class="form-group honeypot" aria-hidden="true">
+            <label for="website">Website</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off"/>
+          </div>
+
+          <div class="form-footer">
+            <p class="form-note">By submitting, you agree that ROCK6 may store your information for evaluation purposes. We do not share data with third parties.</p>
+            <button type="submit" class="btn btn-primary btn-lg btn-submit" id="submitBtn">
+              <span class="btn-text">Submit Proposal</span>
+              <span class="btn-loading" hidden>Sending...</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- SUCCESS STATE -->
+        <div class="form-success" id="formSuccess" hidden>
+          <div class="success-icon">✓</div>
+          <h3>Proposal Received!</h3>
+          <p>Thank you for submitting your proposal. Our team will review your application and reach out within 5–7 business days.</p>
+          <p>A confirmation has been sent to your email address.</p>
+          <a href="index.html" class="btn btn-outline">Back to Home</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">R6</span>
+          <span class="logo-text">ROCK6 <em>Global</em></span>
+        </a>
+        <p>ROCK6 Global Research and Development Group — Investing in ideas that reshape the world.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Invest</h4>
+        <ul>
+          <li><a href="contact.html">Submit Proposal</a></li>
+          <li><a href="industries.html">Our Focus Areas</a></li>
+          <li><a href="about.html">Our Mission</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><a href="mailto:proposals@rock6global.com">proposals@rock6global.com</a></p>
+        <p><a href="tel:+18008006572">+1 (800) ROCK6-GRP</a></p>
+        <p>Global HQ — Available Worldwide</p>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <ul class="social-links">
+          <li><a href="https://linkedin.com/company/rock6global" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+          <li><a href="https://twitter.com/rock6global" target="_blank" rel="noopener noreferrer" title="Twitter"><i class="fab fa-twitter"></i></a></li>
+          <li><a href="https://facebook.com/rock6global" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook"></i></a></li>
+          <li><a href="https://instagram.com/rock6global" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a></li>
+          <li><a href="https://youtube.com/@rock6global" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fab fa-youtube"></i></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 ROCK6 Global Research and Development Group. All rights reserved.</p>
+      <p>Built for the future.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
